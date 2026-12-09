@@ -1,4 +1,4 @@
-FROM --platform=amd64 python:3.15.2-slim-trixie
+FROM --platform=amd64 python:3.15.3-slim-trixie
 
 LABEL maintainer="Luke Tainton <luke@tainton.uk>"
 
